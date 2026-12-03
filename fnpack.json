@@ -16,8 +16,8 @@
       "categories": [
         "系统工具"
       ],
-      "icon_url": "https://raw.githubusercontent.com/chenpingonline/Clash-for-fnos/v1.7.2/fpk/ICON_256.PNG",
-      "readme_url": "https://raw.githubusercontent.com/chenpingonline/Clash-for-fnos/v1.7.2/README.md",
+      "icon_url": "https://raw.githubusercontent.com/chenpingonline/Clash-for-fnos/v1.8.0/fpk/ICON_256.PNG",
+      "readme_url": "https://raw.githubusercontent.com/chenpingonline/Clash-for-fnos/v1.8.0/README.md",
       "bug_report_url": "https://github.com/chenpingonline/Clash-for-fnos/issues",
       "maintainer": "chenping",
       "maintainer_url": "https://github.com/chenpingonline/Clash-for-fnos",
@@ -25,24 +25,24 @@
       "install_type": "",
       "is_docker": false,
       "releases": {
-        "1.7.2": {
-          "updated_at": "2026-11-25T11:05:35Z",
+        "1.8.0": {
+          "updated_at": "2026-12-03T02:02:00Z",
           "os_min_version": "1.1.3100",
           "packages": {
             "all": {
-              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.7.2/Clash.for.fnos_1.7.2_all.fpk",
-              "sha256": "864727d193c9dd19f634eab4b1b80ee08410c351678f2de6f612dd7dbf43bed5",
-              "size": 34459653
+              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.8.0/Clash.for.fnos_1.8.0_all.fpk",
+              "sha256": "aa560fda67c4cd0d9f868ebcae0a9f3ace6418144aad9342b460c427095b9377",
+              "size": 34795680
             },
             "arm": {
-              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.7.2/Clash.for.fnos_1.7.2_arm64.fpk",
-              "sha256": "49df4fab9e9c08493b7d96a4d1c435628cc55facd408a6c4a3f71543d8af1ef0",
-              "size": 42539572
+              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.8.0/Clash.for.fnos_1.8.0_arm64.fpk",
+              "sha256": "b798e221bbdb6ac1007db1f886ea8e5aad40467af9a592676d8ea16f67699b45",
+              "size": 42779466
             },
             "x86": {
-              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.7.2/Clash.for.fnos_1.7.2_x86_64.fpk",
-              "sha256": "367a6aa24d33248e10df64066c890b3d07b75472927e6e1576294cd28545c87c",
-              "size": 45879170
+              "download_url": "https://github.com/chenpingonline/Clash-for-fnos/releases/download/v1.8.0/Clash.for.fnos_1.8.0_x86_64.fpk",
+              "sha256": "5abbb5ff4792aa82e0d28bd97ae5338432a21dacc910c98182b038eb4482b284",
+              "size": 45979395
             }
           }
         }
