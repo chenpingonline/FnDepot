@@ -58,8 +58,8 @@
       "categories": [
         "系统工具"
       ],
-      "icon_url": "https://raw.githubusercontent.com/chenpingonline/nginx-web-fnos/v0.6.3/packaging/fnos/ICON_256.PNG",
-      "readme_url": "https://raw.githubusercontent.com/chenpingonline/nginx-web-fnos/v0.6.3/README.md",
+      "icon_url": "https://raw.githubusercontent.com/chenpingonline/nginx-web-fnos/v0.6.10/packaging/fnos/ICON_256.PNG",
+      "readme_url": "https://raw.githubusercontent.com/chenpingonline/nginx-web-fnos/v0.6.10/README.md",
       "bug_report_url": "https://github.com/chenpingonline/nginx-web-fnos/issues",
       "maintainer": "chenping",
       "maintainer_url": "https://github.com/chenpingonline/nginx-web-fnos",
@@ -67,19 +67,19 @@
       "install_type": "",
       "is_docker": false,
       "releases": {
-        "0.6.3": {
-          "updated_at": "2026-12-02T06:42:00Z",
+        "0.6.10": {
+          "updated_at": "2026-12-03T07:58:00Z",
           "os_min_version": "1.1.3100",
           "packages": {
             "arm": {
-              "download_url": "https://github.com/chenpingonline/nginx-web-fnos/releases/download/v0.6.3/nginx-web-0.6.3-standard-arm64.fpk",
-              "sha256": "448cfa19a9ba5f6e3b38791037a8bfd8cf52e55f14936bd261d1826978f1f8b2",
-              "size": 17290591
+              "download_url": "https://github.com/chenpingonline/nginx-web-fnos/releases/download/v0.6.10/nginx-web-0.6.10-standard-arm64.fpk",
+              "sha256": "5b21e9e3decb6b1668f4e7c3e2241ed23b41dc4368d77f4b5abad1179c62f52e",
+              "size": 17302897
             },
             "x86": {
-              "download_url": "https://github.com/chenpingonline/nginx-web-fnos/releases/download/v0.6.3/nginx-web-0.6.3-standard-x86_64.fpk",
-              "sha256": "eb72f6ff0d23e4f7cea39a72da872156c2d0912c132976723c91b516978a23a6",
-              "size": 18343209
+              "download_url": "https://github.com/chenpingonline/nginx-web-fnos/releases/download/v0.6.10/nginx-web-0.6.10-standard-x86_64.fpk",
+              "sha256": "c27f943f5854538f66d2005dfdbca11cb43b97aef3c24e85c32d649896609a80",
+              "size": 18348143
             }
           }
         }
